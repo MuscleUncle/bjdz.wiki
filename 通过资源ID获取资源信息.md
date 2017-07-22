@@ -34,6 +34,8 @@
         "recordUrl": "http://116.62.168.54:6000//123.png",  --> string | 识别图片url地址。
         "auth": 1,  --> int | 授权id，0=官方，其他id为授权学校id。
         "authName": "金鸡湖学校",  --> string | 授权方名称。
+        "expandUrl": "http://www.baidu.com", --> string | 知识扩展网址
+        "expandLogo": "", --> string | 知识扩展图标
         "resources": [  --> list | 资源列表。
             {
                 "type": 2,  --> int | 资源类型。1=图片，2=视频，3=ISO，4=z安卓
