@@ -20,7 +20,7 @@
         "msg": ""   --> string | 错误信息。code=0，msg为空
     },
     "body": {
-        "endPage": {
+        "endPage": {   -->结束页内容
             "image": "http://image",-->中间图片地址
             "imageWeb": "http://www.baidu.com",  -->图片链接地址，空值表示未设置
             "title": "北京地震局", -->标题文字
