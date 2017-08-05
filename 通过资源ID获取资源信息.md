@@ -24,6 +24,7 @@
             "image": "http://image",-->中间图片地址
             "imageWeb": "http://www.baidu.com",  -->图片链接地址，空值表示未设置
             "title": "北京地震局", -->标题文字
+            "titleWeb": "http://www.163.com", -->标题链接
             "btn": "点我！点我！",  -->按钮文字
             "btnWeb": "http://www.qq。com" -->按钮链接地址，控制表示未设置
         },
