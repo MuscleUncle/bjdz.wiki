@@ -20,6 +20,13 @@
         "msg": ""   --> string | 错误信息。code=0，msg为空
     },
     "body": {
+        "endPage": {
+            "image": "http://image",-->中间图片地址
+            "imageWeb": "http://www.baidu.com",  -->图片链接地址，空值表示未设置
+            "title": "北京地震局", -->标题文字
+            "btn": "点我！点我！",  -->按钮文字
+            "btnWeb": "http://www.qq。com" -->按钮链接地址，控制表示未设置
+        },
         "appId": 1,  --> int | 用户ID。
         "appName": "测试一个APP",  --> string | 应用名称。
         "record": "123123456",  --> string | 识别码。
